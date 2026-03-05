@@ -1,0 +1,127 @@
+body {
+  font-family: 'Cairo', Arial, sans-serif;
+  direction: rtl;
+  background: #f6f9fc;
+  margin: 0;
+}
+
+nav {
+  background: #0066cc;
+}
+nav ul {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: flex; flex-direction: row;
+  align-items: center;
+}
+nav li {
+  margin: 0;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  padding: 16px 32px;
+  transition: background 0.2s;
+}
+nav .active a, nav a:hover {
+  background: #005bb5;
+}
+footer {
+  background: #eee;
+  text-align: center;
+  color: #888;
+  padding: 16px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+main {
+  min-height: 70vh;
+}
+
+section {
+  background: #fff;
+  margin: 40px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px #0001;
+  padding: 32px;
+}
+
+h1, h2, h3 {
+  color: #0066cc;
+}
+button {
+  background: #0066cc;
+  color: #fff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+  margin: 8px 0;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover {
+  background: #005bb5;
+  box-shadow: 0 4px 8px #005bb511;
+}
+input, select, textarea {
+  display: block;
+  width: 98%;
+  padding: 10px;
+  margin-bottom: 13px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1em;
+}
+.error-message {
+  color: #d00;
+  margin-top: 8px;
+}
+
+/* modal */
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 100; 
+  left: 0; top: 0;
+  width: 100%; height: 100%; 
+  background: rgba(0,0,0,0.15);
+}
+.modal-content {
+  background: #fff;
+  margin: 110px auto;
+  padding: 32px 24px;
+  border-radius: 14px;
+  max-width: 420px;
+  position: relative;
+}
+.close {
+  position: absolute;
+  left: 12px; top: 10px;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+table {
+  direction: rtl;
+  border-collapse: collapse;
+  width: 100%;
+  background: #eef5fa;
+  margin: 22px 0;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px 8px;
+  text-align: center;
+}
+th {
+  background: #0066cc;
+  color: #fff;
+}
+tr:nth-child(even) {
+  background: #f6f9fc;
+}

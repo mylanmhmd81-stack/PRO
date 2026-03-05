@@ -1,0 +1,65 @@
+  {% extends 'attendance.html' %}  
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لوحة التحكم | نظام الموارد البشرية</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li class="active"><a href="dashboard.html">الموظفون</a></li>
+      <li><a href="attendance.html">الحضور</a></li>
+      <li><a href="leave.html">الإجازات</a></li>
+      <li><a href="salary.html">الرواتب</a></li>
+      <li style="float:left;"><a href="login.html" id="logoutBtn">خروج</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="employees-section">
+      <h1>قائمة الموظفين</h1>
+      <button id="openEmployeeModal">+ إضافة موظف</button>
+      <div id="employees"></div>
+    </section>
+
+    <!-- يمكنك هنا إضافة إحصاءات مختصرة (عدد الموظفين، عدد الإجازات..) أو روابط سريعة بشكل Cards -->
+    <!-- مثال: -->
+    <section class="dashboard-stats" style="margin-top:42px;">
+      <div style="display:flex;gap:33px;">
+        <div style="flex:1;background:#eef5fa;padding:30px 18px;border-radius:8px;text-align:center;">
+          <h3>عدد الموظفين</h3>
+          <span id="countEmployees" style="font-size:2.2em;font-weight:bold;"></span>
+        </div>
+        <div style="flex:1;background:#eef5fa;padding:30px 18px;border-radius:8px;text-align:center;">
+          <h3>طلبات الإجازة الجديدة</h3>
+          <span id="countLeaves" style="font-size:2.2em;font-weight:bold;"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة إضافة موظف (Modal) -->
+  <div id="employeeModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <form id="addEmployeeForm">
+        <h3>إضافة موظف جديد</h3>
+        <input type="text" id="name" placeholder="الاسم" required>
+        <input type="text" id="department" placeholder="القسم" required>
+        <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+        <input type="date" id="hire_date" required>
+        <input type="number" id="salary" placeholder="الراتب" required>
+        <select id="status">
+          <option value="نشط">نشط</option>
+          <option value="غير نشط">غير نشط</option>
+        </select>
+        <button type="submit">إضافة</button>
+      </form>
+    </div>
+  </div>
+  <footer>جميع الحقوق محفوظة © 2026</footer>
+  <script src="main.js"></script>
+</body>
+</html>

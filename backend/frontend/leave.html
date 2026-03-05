@@ -1,0 +1,46 @@
+  {% extends 'attendance.html' %} 
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الإجازات | الموارد البشرية</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="dashboard.html">الموظفون</a></li>
+      <li><a href="attendance.html">الحضور</a></li>
+      <li class="active"><a href="#">الإجازات</a></li>
+      <li><a href="salary.html">الرواتب</a></li>
+      <li style="float:left;"><a href="login.html" id="logoutBtn">خروج</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="leave-section">
+      <h1>طلبات الإجازة</h1>
+      <button id="openLeaveModal">+ طلب جديد</button>
+      <div id="leaveTable"></div>
+    </section>
+    <div id="leaveModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="closeLeaveModal">&times;</span>
+        <form id="addLeaveForm">
+          <h3>طلب إجازة</h3>
+          <input type="text" id="leave-employee-id" placeholder="معرّف الموظف" required>
+          <select id="leave-type">
+            <option value="سنوية">سنوية</option>
+            <option value="مرضية">مرضية</option>
+            <option value="اضطرارية">اضطرارية</option>
+          </select>
+          <input type="date" id="leave-start-date" required>
+          <input type="date" id="leave-end-date" required>
+          <textarea id="leave-reason" placeholder="سبب الإجازة"></textarea>
+          <button type="submit">إرسال الطلب</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>

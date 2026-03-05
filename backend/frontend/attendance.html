@@ -1,0 +1,33 @@
+{% block content %}
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الحضور والانصراف | الموارد البشرية</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="dashboard.html">الموظفون</a></li>
+      <li class="active"><a href="#">الحضور</a></li>
+      <li><a href="leave.html">الإجازات</a></li>
+      <li><a href="salary.html">الرواتب</a></li>
+      <li style="float:left;"><a href="login.html" id="logoutBtn">خروج</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="attendance-section">
+      <h1>جدول الحضور اليومي</h1>
+      <div>
+        <label for="attendance-date">تاريخ:</label>
+        <input type="date" id="attendance-date" value="">
+        <button id="filterAttendance">بحث</button>
+      </div>
+      <div id="attendanceTable"></div>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>  
+{% endblock %}
